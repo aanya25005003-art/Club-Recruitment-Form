@@ -1,0 +1,90 @@
+<html>
+<head>
+<title> Form </title>
+</head>
+<body>
+<div style="text-align: center;">
+<h1>COLLEGE CLUB REGISTRATION FORM</h1></div>
+<form>
+<fieldset>
+<legend><b>Full Name:</b></legend>
+<label>Firstname:<input type="text" name="firstname"></label>
+<label>Lastname:<input type="text" name="lastname"></label>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Class Info:</b></legend>
+<label>Roll number:<input type="text" name="rollnumber"></label>
+<label> Department:<input type="text" name="department"></label>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Duration of Education:</b></legend>
+<label for="years">Years of Study:</label>
+<select id="years" name="Years of Study">
+ <option value="one">One</option>
+ <option value="two">Two</option>
+ <option value="three">Three</option>
+  <option value="four">Four</option>
+ <option value="none" selected>None</option>
+</select>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Gender:</b></legend>
+<input type="radio" name="gender" value="male" id="male">
+<label for ="male">Male</label>
+<input type="radio" name="gender" value="female" id="female">
+<label for ="female">Female</label>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Clubs interested in joining:</b></legend>
+<input type="checkbox" id="codingClub" name="clubs" value="coding">
+<label for="codingClub">Coding Club</label><br>
+<input type="checkbox" id="roboticsClub" name="clubs" value="robotics">
+<label for="roboticsClub">Robotics Club</label><br>
+<input type="checkbox" id="literaryClub" name="clubs" value="literary">
+<label for="literaryClub">Literary Club</label><br>
+<input type="checkbox" id="sportsClub" name="clubs" value="sports">
+<label for="sportsClub">Sports Club</label><br>
+<input type="checkbox" id="musicClub" name="clubs" value="music">
+<label for="musicClub">Music Club</label><br>
+<input type="checkbox" id="artClub" name="clubs" value="art">
+<label for="artClub">Art Club</label><br>
+<input type="checkbox" id="dramaClub" name="clubs" value="drama">
+<label for="dramaClub">Drama Club</label><br>
+<input type="checkbox" id="debateClub" name="clubs" value="debate">
+<label for="debateClub">Debate Club</label><br>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Contact Details:</b></legend>
+            <label>Email Address:<input type="email" name="email"></label>
+            <label>Phone Number:<input type="text" name="phone"></label>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Date of Birth:</b></legend>
+<form action="/submit_birthday.php" method="post">
+  <label for="birthday">Date of Birth:</label>
+  <input type="date" id="birthday" name="birthday" required>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>About Yourself:</b></legend>
+<label for="file-select">Upload: </label>
+<input type="file" name="upload" id="file-select>
+</fieldset>
+<br>
+<fieldset>
+<legend><b>Short Description or Reason for Joining:</b></legend>
+<label for="address">Short Description or Reason for Joining:</label>
+<textarea rows="3" cols="30" name="address" id="address"></textarea>
+</fieldset>
+<br>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</form>
+</body>
+</html>
